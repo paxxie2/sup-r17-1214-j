@@ -10,3 +10,5 @@ export const clamp = (n, lo, hi) => {
 };
 
 export const clampPercent = (n) => clamp(n, 0, 100);
+
+export const clampUnit = (n) => clamp(n, 0, 1);
